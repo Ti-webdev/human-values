@@ -1,0 +1,7 @@
+data/
+*.log
+node_modules/
+.DS_Store
+.wrangler/
+.dev.vars
+.playwright-mcp/

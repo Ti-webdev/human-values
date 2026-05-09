@@ -1,0 +1,16 @@
+# Конфиг для Cloudflare Pages.
+# Деплой: подключите GitHub-репо в Cloudflare Pages → Pages подхватит этот файл.
+# KV можно привязать здесь (id ниже) или через дашборд Pages → Settings → Bindings.
+
+name = "human-values"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "."
+
+# KV-неймспейс для хранения сохранённых состояний `<hash>.json`.
+# Создайте один раз: `npx wrangler kv namespace create STATES`,
+# вставьте полученный id ниже. Также можно настроить через дашборд Pages.
+# preview_id используется в `wrangler pages dev` для локального эмулятора.
+[[kv_namespaces]]
+binding = "STATES"
+id = ""
+preview_id = ""
